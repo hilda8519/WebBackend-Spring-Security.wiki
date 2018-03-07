@@ -1,0 +1,2 @@
+Welcome to the WebBackend-Spring-Security wiki!
+The project contains a full version of Web backend service. The project is based on Java Spring Framework/Json.The system provide Session management for single user and group. The system supports MySQL database and oauth2 security verification. It support SMS/facebook/Google account resignation/log in/log out. It use Rbac data model to control authority.
